@@ -1,0 +1,28 @@
+body {
+  height: 500px;
+  background-image: url("../img/Razor.jpg");
+  background-repeat:no-repeat;
+  background-position-x:center;
+  background-position-y:0cm;
+  background-size: 120rem;
+}
+
+li{
+  display: inline-block;
+  margin-left: 20px;
+  margin-bottom: 10px;
+  font-family: Arial;
+  font-size: 18px;
+}
+table{
+  background-image: url("../img/tabla1.jpg");
+  background-repeat:no-repeat;
+  background-position-x:center;
+  background-position-y:0cm;
+  background-size: 30rem;
+  border-collapse: collapse;
+  width: 100%;
+}
+th, td{
+  border: solid 2px black;
+}

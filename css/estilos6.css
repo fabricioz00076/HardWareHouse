@@ -1,0 +1,8 @@
+body {
+  height: 500px;
+  background-image: url("../img/Venti.jpg");
+  background-repeat:no-repeat;
+  background-position-x:center;
+  background-position-y:0cm;
+  background-size: 120rem;
+}
